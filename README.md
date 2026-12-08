@@ -1,16 +1,61 @@
-# React + Vite
+# Personal Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
 
-Currently, two official plugins are available:
+A personal portfolio website developed to showcase my technical skills, professional background, projects, and software development experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The website provides an overview of my profile and allows recruiters and visitors to explore my work and connect with me.
 
-## React Compiler
+## Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://aishwaryat-18.github.io/portfolio/
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Responsive Web Design
+
+## Key Features
+
+- Professional introduction and profile.
+- Technical skills and technologies.
+- Educational qualifications.
+- Professional experience.
+- Project portfolio showcasing practical work.
+- Contact information and social profile links.
+- Responsive design for different screen sizes.
+
+## Sections
+
+- Home
+- About Me
+- Skills
+- Education
+- Experience
+- Projects
+- Contact
+
+## Deployment
+
+The portfolio website is hosted using GitHub Pages.
+
+Live Website: https://aishwaryat-18.github.io/portfolio/
+
+## What I Learned
+
+- Building responsive websites using HTML and CSS.
+- Implementing interactive functionality using JavaScript.
+- Creating structured and reusable web page components.
+- Designing user-friendly interfaces.
+- Hosting and maintaining websites using GitHub Pages.
+
+## Developer
+
+**Aishwarya Tuppada**
+
+- GitHub: https://github.com/AishwaryaT-18
+- LinkedIn: https://www.linkedin.com/in/aishwarya-t-31174a238/
+- Portfolio: https://aishwaryat-18.github.io/portfolio/
